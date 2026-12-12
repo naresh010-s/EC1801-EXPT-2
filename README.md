@@ -26,7 +26,7 @@ logic_gates_tb.v	All input combinations and VCD generation
 
 
 
-<img width="1920" height="1080" alt="EXP 2" src="https://github.com/user-attachments/assets/2a6c4a47-5c96-434a-a9ce-6a5f6633909c" />
+
 
  
 
@@ -79,6 +79,7 @@ Y_NOT = A'
 The design was compiled and simulated using Synopsys VCS, and the functionality was verified using DVE waveform analysis, matching the expected truth table.
 Output
 # OUTPUT
+<img width="1920" height="1080" alt="EXP 2" src="https://github.com/user-attachments/assets/880ca433-f333-4489-8cd6-b989ccc94a58" />
 
 
  
