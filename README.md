@@ -26,9 +26,10 @@ logic_gates_tb.v	All input combinations and VCD generation
 
 
 
+<img width="1920" height="1080" alt="EXP 2" src="https://github.com/user-attachments/assets/2a6c4a47-5c96-434a-a9ce-6a5f6633909c" />
 
  
-<img width="940" height="318" alt="image" src="https://github.com/user-attachments/assets/8a343bdb-ffb4-4aac-8b88-cf59eca374a8" />
+
 
 # Simulation Procedure
 STEP 1 – Open Terminal
